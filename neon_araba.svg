@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b18"/><stop offset=".55" stop-color="#241052"/><stop offset="1" stop-color="#090b18"/></linearGradient><linearGradient id="road"><stop stop-color="#161a31"/><stop offset="1" stop-color="#05060b"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><circle cx="830" cy="330" r="220" fill="#8d35ff" opacity=".14"/><path d="M0 1300 Q540 1170 1080 1300 L1080 1920H0Z" fill="url(#road)"/>
+<path d="M120 1520 L270 1360 Q320 1320 420 1310 L720 1320 Q800 1330 890 1410 L970 1520 L900 1580 H190Z" fill="#101522" stroke="#b84cff" stroke-width="10"/>
+<path d="M300 1365 L430 1295 H685 L790 1375Z" fill="#111a2b" stroke="#55d7ff" stroke-width="7"/>
+<circle cx="285" cy="1550" r="75" fill="#05070d" stroke="#7b34ff" stroke-width="18"/><circle cx="790" cy="1550" r="75" fill="#05070d" stroke="#7b34ff" stroke-width="18"/>
+<path d="M170 1490 H930" stroke="#ff3dbd" stroke-width="14"/><path d="M70 1710 H1010" stroke="#5930ff" stroke-width="8" opacity=".5"/>
+<text x="80" y="220" fill="white" font-family="Arial" font-size="54" font-weight="700">NIGHT DRIVE</text><text x="84" y="275" fill="#b84cff" font-family="Arial" font-size="26">ORIGINAL VECTOR SERIES</text>
+</svg>

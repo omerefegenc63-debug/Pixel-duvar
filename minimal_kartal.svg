@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#f0eee9"/><path d="M100 1550 Q540 300 980 1550" fill="none" stroke="#151515" stroke-width="24"/><path d="M290 1020 Q430 650 540 520 Q650 650 790 1020 L720 980 650 1120 540 1040 430 1120 360 980Z" fill="#151515"/>
+<circle cx="470" cy="760" r="18" fill="#f0eee9"/><circle cx="610" cy="760" r="18" fill="#f0eee9"/>
+<path d="M500 850 Q540 875 580 850" fill="none" stroke="#f0eee9" stroke-width="12"/>
+<text x="540" y="1680" text-anchor="middle" fill="#151515" font-family="Arial" font-size="52" font-weight="700">WILD LINE</text>
+</svg>

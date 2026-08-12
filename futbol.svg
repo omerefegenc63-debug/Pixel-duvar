@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#071b1c"/><stop offset="1" stop-color="#03100d"/></linearGradient></defs>
+<rect width="1080" height="1920" fill="url(#g)"/><circle cx="540" cy="670" r="430" fill="#12d98b" opacity=".07"/><path d="M0 1240 Q540 1120 1080 1240 V1920H0Z" fill="#052419"/>
+<path d="M540 430 l80 58 -30 98 h-100 l-30-98z" fill="#f4f4f4" stroke="#18e08f" stroke-width="10"/>
+<path d="M540 586 L380 700 L440 870 L640 870 L700 700Z" fill="none" stroke="#18e08f" stroke-width="12"/>
+<path d="M440 870 L300 1030 M640 870 L780 1030 M380 700 L220 620 M700 700 L860 620" stroke="#18e08f" stroke-width="12"/>
+<circle cx="540" cy="670" r="470" fill="none" stroke="#18e08f" stroke-width="6" opacity=".5"/>
+<text x="70" y="150" fill="white" font-family="Arial" font-size="58" font-weight="700">MATCH DAY</text><text x="73" y="205" fill="#18e08f" font-family="Arial" font-size="27">VECTOR FOOTBALL</text>
+<text x="540" y="1510" text-anchor="middle" fill="white" font-family="Arial" font-size="120" font-weight="900">90'</text>
+</svg>
